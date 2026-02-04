@@ -92,7 +92,6 @@ MOA는 여러 AI 에이전트를 사용하며 흩어지는 작업 결과와 맥�
 
 - **moa-be**  
   Spring Boot 기반 MOA 백엔드  
-  (스크랩 · Draft · Digest 구조)
 
 - **moa-fe**  
   MOA 웹/확장프로그램 프론트엔드
