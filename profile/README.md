@@ -2,6 +2,50 @@
 
 우리는 **AI를 사용하는 과정 자체를 기록으로 남기는 방법**을 고민하는 팀입니다.  
 결과보다 **과정**, 정리보다 **흐름**에 집중합니다.
+<table width="100%">
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/str-leshs">
+        <img src="https://github.com/str-leshs.png" width="100px;" alt="이은서 프로필" style="border-radius: 50%;"/><br />
+        <sub><b>이은서</b></sub>
+      </a>
+      <br />
+      <div align="center" style="margin-top: 10px;">
+        <b>PM,BE</b>
+      </div>
+      <br />
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/Hwangyerin">
+        <img src="https://github.com/Hwangyerin.png" width="100px;" alt="황예린 프로필" style="border-radius: 50%;"/><br />
+        <sub><b>황예린</b></sub>
+      </a>
+      <div align="center" style="margin-top: 10px;">
+        <b>DE,FE</b>
+      </div>
+      <br/>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/baeksohyun12">
+        <img src="https://github.com/baeksohyun12.png" width="100px;" alt="백소현 프로필" style="border-radius: 50%;"/><br />
+        <sub><b>백소현</b></sub>
+      </a>
+      <div align="center" style="margin-top: 10px;">
+        <b>FE,QA</b>
+      </div>
+      <br />
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/Gcript">
+        <img src="https://github.com/Gcript.png" width="100px;" alt="김태건 프로필" style="border-radius: 50%;"/><br />
+        <sub><b>김태건</b></sub>
+      </a>
+      <div align="center" style="margin-top: 10px;">
+        <b>BE,QA</b>
+      </div>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -30,6 +74,19 @@ MOA는 여러 AI 에이전트를 사용하며 흩어지는 작업 결과와 맥�
 - **요약은 필요할 때만 갱신한다**
 
 ---
+## ✨ Core Features
+
+![Scrap Flow](./images/feat1.gif)
+![AI Recommendation](./images/feat2.gif)
+![Project Digest](./images/feat4.gif)
+
+---
+
+## 🏗 System Architecture
+
+![Architecture](./images/system-architecture.gif)
+
+---
 
 ## 📦 Our Repositories
 
@@ -40,62 +97,5 @@ MOA는 여러 AI 에이전트를 사용하며 흩어지는 작업 결과와 맥�
 - **moa-fe**  
   MOA 웹/확장프로그램 프론트엔드
 
----
-
-## team. SYNERGY
-<table width="100%">
-  <tr>
-    <td align="center" width="33.33%" valign="top">
-      <a href="https://github.com/str-leshs">
-        <img src="https://github.com/str-leshs.png" width="100px;" alt="이은서 프로필" style="border-radius: 50%;"/><br />
-        <sub><b>이은서</b></sub>
-      </a>
-      <br />
-      <div align="center" style="margin-top: 10px;">
-        <b>PM,BE</b>
-      </div>
-      <br />
-    </td>
-    <td align="center" width="33.33%" valign="top">
-      <a href="https://github.com/Hwangyerin">
-        <img src="https://github.com/Hwangyerin.png" width="100px;" alt="황예린 프로필" style="border-radius: 50%;"/><br />
-        <sub><b>황예린</b></sub>
-      </a>
-      <div align="center" style="margin-top: 10px;">
-        <b>DE,FE</b>
-      </div>
-      <br/>
-    </td>
-    <td align="center" width="33.33%" valign="top">
-      <a href="https://github.com/baeksohyun12">
-        <img src="https://github.com/baeksohyun12.png" width="100px;" alt="백소현 프로필" style="border-radius: 50%;"/><br />
-        <sub><b>백소현</b></sub>
-      </a>
-      <div align="center" style="margin-top: 10px;">
-        <b>FE,QA</b>
-      </div>
-      <br />
-    </td>
-    <td align="center" width="33.33%" valign="top">
-      <a href="https://github.com/Gcript">
-        <img src="https://github.com/Gcript.png" width="100px;" alt="김태건 프로필" style="border-radius: 50%;"/><br />
-        <sub><b>김태건</b></sub>
-      </a>
-      <div align="center" style="margin-top: 10px;">
-        <b>BE,QA</b>
-      </div>
-    </td>
-  </tr>
-</table>
 
 
----
-
-## 🚀 Why This Matters
-
-AI 도구는 많아졌지만,  
-**우리는 여전히 “어떻게 여기까지 왔는지”를 잊습니다.**
-
-MOA는  
-> 결과만 남는 프로젝트가 아니라  
-> **과정이 자산이 되는 프로젝트**를 목표로 합니다.
